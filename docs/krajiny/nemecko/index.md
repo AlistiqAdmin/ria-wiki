@@ -21,7 +21,7 @@ tags:
 |------------|---------|-----|---------|
 | Populácia | {{ nemecko.populacia_mil }} mil. | – | – |
 | HDP | {{ nemecko.hdp_mld_eur }} mld. EUR | – | – |
-| HDP na obyvateľa | {{ nemecko.hdp_na_obyvatela_eur \| int \| string }} EUR | – | – |
+| HDP na obyvateľa | {{ nemecko.hdp_na_obyvatela_eur | int | string }} EUR | – | – |
 | DESI skóre | {{ nemecko.desi_skore }} / 100 | {{ nemecko.desi_rok }} | {{ nemecko.desi_poradie_eu }}/27 v EÚ |
 | UN EGDI | {{ nemecko.un_egdi }} | {{ nemecko.un_egdi_rok }} | {{ nemecko.un_egdi_poradie }}. globálne |
 
