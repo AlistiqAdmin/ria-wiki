@@ -1,0 +1,226 @@
+# Centrálny súbor štatistík krajín
+# Aktualizovaný skriptom update_data.py
+# Manuálne doplniť: desi_skore, desi_poradie, ireg_* hodnoty
+# Posledná aktualizácia: 2026-06
+
+nemecko:
+  nazov: Nemecko
+  nazov_en: Germany
+  iso: DE
+  vlajka: "🇩🇪"
+  populacia_mil: 84.4
+  hdp_mld_eur: 3867
+  hdp_na_obyvatela_eur: 45900
+  administrativna_tradicia: Kontinentálna (federálna)
+  clenstvo_eu: true
+  # Digitálne indexy – aktualizovať raz ročne
+  desi_skore: 68.3
+  desi_rok: 2024
+  desi_poradie_eu: 13
+  un_egdi: 0.9062
+  un_egdi_rok: 2024
+  un_egdi_poradie: 12
+  # iREG – OECD Regulatory Policy Outlook
+  ireg_ria_pri_tvorbe: 3.8      # z 5
+  ireg_ria_pri_transpozicii: 3.2
+  ireg_konzultacie: 3.5
+  ireg_ex_post: 2.9
+  ireg_rok: 2024
+  # Hlavná inštitúcia
+  hlavna_institucia: Bundesministerium für Digitales und Staatsmodernisierung (BMDS)
+  hlavna_institucia_url: https://www.bundesregierung.de/breg-en/federal-government/ministries/ministry-for-digitalisation-and-state-modernisation
+  ria_institucia: Nationaler Normenkontrollrat (NKR)
+  ria_institucia_url: https://www.normenkontrollrat.bund.de
+  # Hodnotenie
+  celkova_vyspelosť: Pokročilý   # Líder / Pokročilý / Rozvíjajúci sa / Začínajúci
+  porovnatelnost_sr: Stredná     # Vysoká / Stredná / Nízka
+
+estonsko:
+  nazov: Estónsko
+  nazov_en: Estonia
+  iso: EE
+  vlajka: "🇪🇪"
+  populacia_mil: 1.37
+  hdp_mld_eur: 38.5
+  hdp_na_obyvatela_eur: 28900
+  administrativna_tradicia: Nordická / CEE
+  clenstvo_eu: true
+  desi_skore: 81.0
+  desi_rok: 2024
+  desi_poradie_eu: 3
+  un_egdi: 0.9472
+  un_egdi_rok: 2024
+  un_egdi_poradie: 3
+  ireg_ria_pri_tvorbe: 3.2
+  ireg_ria_pri_transpozicii: 2.8
+  ireg_konzultacie: 3.8
+  ireg_ex_post: 2.5
+  ireg_rok: 2024
+  hlavna_institucia: Majandus- ja Kommunikatsiooniministeerium (MKM)
+  hlavna_institucia_url: https://www.mkm.ee/en
+  ria_institucia: Riigikantselei (Štátna kancelária)
+  ria_institucia_url: https://www.riigikantselei.ee/en
+  celkova_vyspelosť: Líder
+  porovnatelnost_sr: Stredná
+
+# --- Doplniť pre ostatné krajiny rovnakou štruktúrou ---
+dansko:
+  nazov: Dánsko
+  nazov_en: Denmark
+  iso: DK
+  vlajka: "🇩🇰"
+  populacia_mil: 5.9
+  hdp_mld_eur: 370
+  hdp_na_obyvatela_eur: 62800
+  administrativna_tradicia: Nordická
+  clenstvo_eu: true
+  desi_skore: 79.8
+  desi_rok: 2024
+  desi_poradie_eu: 4
+  un_egdi: 0.9542
+  un_egdi_rok: 2024
+  un_egdi_poradie: 1
+  hlavna_institucia: Digitaliseringsstyrelsen (DIGST)
+  hlavna_institucia_url: https://en.digst.dk
+  ria_institucia: Office for Economic Business Affairs (OES)
+  ria_institucia_url: https://www.oes.dk/en
+  celkova_vyspelosť: Líder
+  porovnatelnost_sr: Nízka
+
+holandsko:
+  nazov: Holandsko
+  nazov_en: Netherlands
+  iso: NL
+  vlajka: "🇳🇱"
+  populacia_mil: 17.9
+  hdp_mld_eur: 1053
+  hdp_na_obyvatela_eur: 58700
+  administrativna_tradicia: Kontinentálna
+  clenstvo_eu: true
+  desi_skore: 79.1
+  desi_rok: 2024
+  desi_poradie_eu: 5
+  un_egdi: 0.9228
+  un_egdi_rok: 2024
+  un_egdi_poradie: 8
+  hlavna_institucia: Ministerie van Binnenlandse Zaken en Koninkrijksrelaties (BZK)
+  hlavna_institucia_url: https://www.digitaleoverheid.nl/en
+  ria_institucia: Adviescollege Toetsing Regeldruk (ATR)
+  ria_institucia_url: https://www.atr.nl
+  celkova_vyspelosť: Pokročilý
+  porovnatelnost_sr: Stredná
+
+rakusko:
+  nazov: Rakúsko
+  nazov_en: Austria
+  iso: AT
+  vlajka: "🇦🇹"
+  populacia_mil: 9.1
+  hdp_mld_eur: 477
+  hdp_na_obyvatela_eur: 52400
+  administrativna_tradicia: Kontinentálna (federálna)
+  clenstvo_eu: true
+  desi_skore: 60.1
+  desi_rok: 2024
+  desi_poradie_eu: 18
+  un_egdi: 0.8914
+  un_egdi_rok: 2024
+  un_egdi_poradie: 20
+  hlavna_institucia: Bundesministerium für Digitalisierung (BMD)
+  hlavna_institucia_url: https://www.digitales.oesterreich.gv.at/en
+  ria_institucia: Bundeskanzleramt – Verfassung und Legistik
+  ria_institucia_url: https://www.bundeskanzleramt.gv.at/agenda/verfassung-und-legistik.html
+  celkova_vyspelosť: Rozvíjajúci sa
+  porovnatelnost_sr: Vysoká
+
+cesko:
+  nazov: Česká republika
+  nazov_en: Czech Republic
+  iso: CZ
+  vlajka: "🇨🇿"
+  populacia_mil: 10.9
+  hdp_mld_eur: 282
+  hdp_na_obyvatela_eur: 25800
+  administrativna_tradicia: Kontinentálna / CEE
+  clenstvo_eu: true
+  desi_skore: 54.9
+  desi_rok: 2024
+  desi_poradie_eu: 21
+  un_egdi: 0.8603
+  un_egdi_rok: 2024
+  un_egdi_poradie: 28
+  hlavna_institucia: Digitální a informační agentura (DIA)
+  hlavna_institucia_url: https://www.dia.gov.cz
+  ria_institucia: Odbor vládní legislativy – Úřad vlády ČR
+  ria_institucia_url: https://www.vlada.cz/cz/ppov/lrv/ria/uvod-ria-91201
+  celkova_vyspelosť: Rozvíjajúci sa
+  porovnatelnost_sr: Vysoká
+
+polsko:
+  nazov: Poľsko
+  nazov_en: Poland
+  iso: PL
+  vlajka: "🇵🇱"
+  populacia_mil: 36.8
+  hdp_mld_eur: 723
+  hdp_na_obyvatela_eur: 19600
+  administrativna_tradicia: Kontinentálna / CEE
+  clenstvo_eu: true
+  desi_skore: 55.9
+  desi_rok: 2024
+  desi_poradie_eu: 24
+  un_egdi: 0.8627
+  un_egdi_rok: 2024
+  un_egdi_poradie: 27
+  hlavna_institucia: Ministerstwo Cyfryzacji
+  hlavna_institucia_url: https://www.gov.pl/web/cyfryzacja
+  ria_institucia: Kancelaria Prezesa Rady Ministrów (KPRM)
+  ria_institucia_url: https://www.gov.pl/web/premier/ocena-skutkow-regulacji
+  celkova_vyspelosť: Rozvíjajúci sa
+  porovnatelnost_sr: Stredná
+
+finsko:
+  nazov: Fínsko
+  nazov_en: Finland
+  iso: FI
+  vlajka: "🇫🇮"
+  populacia_mil: 5.6
+  hdp_mld_eur: 272
+  hdp_na_obyvatela_eur: 48500
+  administrativna_tradicia: Nordická
+  clenstvo_eu: true
+  desi_skore: 74.3
+  desi_rok: 2024
+  desi_poradie_eu: 7
+  un_egdi: 0.9388
+  un_egdi_rok: 2024
+  un_egdi_poradie: 5
+  hlavna_institucia: Valtiovarainministeriö – Ministry of Finance (Digital)
+  hlavna_institucia_url: https://vm.fi/en/digital-government
+  ria_institucia: Prime Minister's Office – Better Regulation Unit
+  ria_institucia_url: https://vnk.fi/en/better-regulation
+  celkova_vyspelosť: Líder
+  porovnatelnost_sr: Nízka
+
+irsko:
+  nazov: Írsko
+  nazov_en: Ireland
+  iso: IE
+  vlajka: "🇮🇪"
+  populacia_mil: 5.1
+  hdp_mld_eur: 504
+  hdp_na_obyvatela_eur: 98400
+  administrativna_tradicia: Anglosaská
+  clenstvo_eu: true
+  desi_skore: 70.7
+  desi_rok: 2024
+  desi_poradie_eu: 10
+  un_egdi: 0.9032
+  un_egdi_rok: 2024
+  un_egdi_poradie: 14
+  hlavna_institucia: Office of the Government Chief Information Officer (OGCIO)
+  hlavna_institucia_url: https://www.ogcio.gov.ie
+  ria_institucia: Better Regulation Unit – DPER
+  ria_institucia_url: https://www.gov.ie/en/organisation-information/bff2f-better-regulation
+  celkova_vyspelosť: Pokročilý
+  porovnatelnost_sr: Nízka

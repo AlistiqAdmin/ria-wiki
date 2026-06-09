@@ -1,0 +1,62 @@
+site_name: RIA Wiki – Analýza krajín
+site_description: Komparatívna analýza digitálnej transformácie a lepšej regulácie
+site_author: Alistiq s.r.o.
+site_url: https://tvojaorg.github.io/ria-wiki
+
+theme:
+  name: material
+  language: sk
+  palette:
+    primary: indigo
+    accent: blue
+  features:
+    - navigation.tabs          # Hlavné sekcie ako záložky
+    - navigation.sections      # Skupiny v bočnom menu
+    - navigation.expand        # Automaticky rozbalené menu
+    - navigation.top           # Tlačidlo "späť hore"
+    - search.highlight         # Zvýraznenie výsledkov vyhľadávania
+    - search.suggest           # Návrhy pri vyhľadávaní
+    - content.tooltips         # Tooltips pri hover na linky
+
+plugins:
+  - search:
+      lang: cs               # Najbližší jazyk k slovenčine pre stemming
+  - tags:                    # Automatická stránka tagov
+      tags_file: tags.md
+  - macros:                  # Čítanie YAML dát v MD súboroch
+      include_yaml:
+        - data/krajiny.yml
+
+markdown_extensions:
+  - tables
+  - attr_list
+  - admonition               # Farebné boxy (info, warning, tip)
+  - pymdownx.details         # Rozbaľovacie sekcie
+  - pymdownx.superfences     # Bloky kódu
+  - pymdownx.tabbed:         # Záložky v obsahu
+      alternate_style: true
+
+nav:
+  - Úvod: index.md
+  - Krajiny:
+    - Nemecko: krajiny/nemecko/index.md
+    - Estónsko: krajiny/estonsko/index.md
+    - Dánsko: krajiny/dansko/index.md
+    - Holandsko: krajiny/holandsko/index.md
+    - Rakúsko: krajiny/rakusko/index.md
+    - Česká republika: krajiny/cesko/index.md
+    - Poľsko: krajiny/polsko/index.md
+    - Fínsko: krajiny/finsko/index.md
+    - Írsko: krajiny/irsko/index.md
+  - Koncepty:
+    - RIA: koncepty/ria.md
+    - Digitalcheck: koncepty/digitalcheck.md
+    - X-Road: koncepty/x-road.md
+    - DESI: koncepty/desi.md
+  - Metodika: metodika/index.md
+  - Tagy: tags.md
+
+extra:
+  social:
+    - icon: fontawesome/solid/globe
+      link: https://alistiq.com

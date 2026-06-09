@@ -1,0 +1,33 @@
+name: Deploy MkDocs na GitHub Pages
+
+on:
+  push:
+    branches:
+      - main          # Deploy sa spustí pri každom push na main
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repozitára
+        uses: actions/checkout@v4
+
+      - name: Nastav Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Nainštaluj závislosti
+        run: |
+          pip install mkdocs-material
+          pip install mkdocs-macros-plugin
+
+      - name: Zbuilduj a deployuj MkDocs
+        run: mkdocs gh-deploy --force
+
+
