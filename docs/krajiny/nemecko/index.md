@@ -19,7 +19,7 @@ tags:
 
 | Ukazovateľ | Hodnota | Rok | Poradie |
 |------------|---------|-----|---------|
-| Populácia | {{ nemecko.populacia_mil }} mil. | – | – |
+| Populácia-test | {{ nemecko.populacia_mil }} mil. | – | – |
 | HDP | {{ nemecko.hdp_mld_eur }} mld. EUR | – | – |
 | HDP na obyvateľa | {{ nemecko.hdp_na_obyvatela_eur | int | string }} EUR | – | – |
 | DESI skóre | {{ nemecko.desi_skore }} / 100 | {{ nemecko.desi_rok }} | {{ nemecko.desi_poradie_eu }}/27 v EÚ |
